@@ -1,7 +1,7 @@
 {
   "schema_version": "13.0",
-  "generated_at": "2026-12-19T10:57:41.823087+00:00",
-  "generated_at_display": "19.12.2026 10:57 UTC",
+  "generated_at": "2026-12-20T11:01:31.555562+00:00",
+  "generated_at_display": "20.12.2026 11:01 UTC",
   "sources_checked": {
     "google_news_rss": true,
     "press_eye_news": true,
@@ -451,66 +451,6 @@
       "priority": 60
     },
     {
-      "id": "12513221a0660b53f71b",
-      "title": "Endoscopic Sleeve Gastroplasty as a Multisystem Metabolic Intervention: A Systematic Evidence Mapping Study.",
-      "title_de": "Endoscopic Sleeve Gastroplasty as a Multisystem Metabolic Intervention: A Systematic Evidence Mapping Studie.",
-      "summary_de": "Die Quelle beschreibt eine wissenschaftliche Information aus dem Forschungsbereich. Die wesentlichen Angaben werden auf Grundlage des verfügbaren Originalinhalts zusammengefasst.",
-      "detailed_summary_de": "Die Meldung betrifft den Forschungsbereich Typ-2-Diabetes. Die Zusammenfassung basiert auf dem verfügbaren Inhalt der Quelle PubMed / Europe PMC. Nicht im verfügbaren Inhalt enthaltene Ergebnisse werden nicht ergänzt.",
-      "why_relevant": "Die Meldung ist für den entsprechenden Forschungsbereich relevant.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43121074/",
-      "source": "PubMed / Europe PMC",
-      "country": "",
-      "published": "2027-02-01",
-      "published_display": "01.02.2027",
-      "topic": "diabetes",
-      "category": "forschung",
-      "press": false,
-      "evidence": "frueh",
-      "evidence_key": "frueh",
-      "study_phase": "Nicht angegeben",
-      "priority": 60
-    },
-    {
-      "id": "a1f3db79f6be43cc4a2d",
-      "title": "Antidiabetic Drug Use and Risk of Colorectal Cancer in Patients With Type 2 Diabetes: A Nationwide Cohort Study.",
-      "title_de": "Antidiabetic Drug Use and Risk of Colorectal Cancer in bei Patienten mit Type 2 Diabetes: A Nationwide Cohort Studie.",
-      "summary_de": "Die Quelle beschreibt eine wissenschaftliche Information aus dem Forschungsbereich. Die wesentlichen Angaben werden auf Grundlage des verfügbaren Originalinhalts zusammengefasst.",
-      "detailed_summary_de": "Die Meldung betrifft den Forschungsbereich Typ-2-Diabetes. Die Zusammenfassung basiert auf dem verfügbaren Inhalt der Quelle PubMed / Europe PMC. Nicht im verfügbaren Inhalt enthaltene Ergebnisse werden nicht ergänzt.",
-      "why_relevant": "Die Meldung ist für den entsprechenden Forschungsbereich relevant.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43207316/",
-      "source": "PubMed / Europe PMC",
-      "country": "",
-      "published": "2027-01-01",
-      "published_display": "01.01.2027",
-      "topic": "diabetes",
-      "category": "forschung",
-      "press": false,
-      "evidence": "frueh",
-      "evidence_key": "frueh",
-      "study_phase": "Nicht angegeben",
-      "priority": 60
-    },
-    {
-      "id": "2210fa2e62dfdef5c981",
-      "title": "Screening for Type 2 Diabetes in Children and Adolescents: A Scoping Review of Evidence-Based Recommendations.",
-      "title_de": "Neue Forschung zu Typ-2-Diabetes",
-      "summary_de": "Die Quelle beschreibt eine wissenschaftliche Information aus dem Forschungsbereich. Die wesentlichen Angaben werden auf Grundlage des verfügbaren Originalinhalts zusammengefasst.",
-      "detailed_summary_de": "Die Meldung betrifft den Forschungsbereich Typ-2-Diabetes. Die Zusammenfassung basiert auf dem verfügbaren Inhalt der Quelle PubMed / Europe PMC. Nicht im verfügbaren Inhalt enthaltene Ergebnisse werden nicht ergänzt.",
-      "why_relevant": "Die Meldung ist für den entsprechenden Forschungsbereich relevant.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43185922/",
-      "source": "PubMed / Europe PMC",
-      "country": "",
-      "published": "2027-01-01",
-      "published_display": "01.01.2027",
-      "topic": "diabetes",
-      "category": "forschung",
-      "press": false,
-      "evidence": "frueh",
-      "evidence_key": "frueh",
-      "study_phase": "Nicht angegeben",
-      "priority": 60
-    },
-    {
       "id": "617d476cf685681ab07b",
       "title": "Differential Effects of Protein Quality on Postprandial Lipemia in Response to a Fat-Rich Meal in Type 2 Diabetes: Comparison of Whey, Casein, Gluten, and Cod Protein",
       "title_de": "Neue Forschung zu Typ-2-Diabetes",
@@ -789,34 +729,14 @@
       "evidence_key": "frueh",
       "study_phase": "Nicht angegeben",
       "priority": 0
-    },
-    {
-      "id": "09ca944e4d30b6849fd0",
-      "title": "Prediction of Polygenic Risks by Screening Thousands of Polygenic Scores.",
-      "title_de": "Neue Forschung zu Typ-2-Diabetes",
-      "summary_de": "Die Quelle beschreibt eine wissenschaftliche Information aus dem Forschungsbereich. Die wesentlichen Angaben werden auf Grundlage des verfügbaren Originalinhalts zusammengefasst.",
-      "detailed_summary_de": "Die Meldung betrifft den Forschungsbereich Typ-2-Diabetes. Die Zusammenfassung basiert auf dem verfügbaren Inhalt der Quelle PubMed / Europe PMC. Nicht im verfügbaren Inhalt enthaltene Ergebnisse werden nicht ergänzt.",
-      "why_relevant": "Die Meldung ist für den entsprechenden Forschungsbereich relevant.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43152292/",
-      "source": "PubMed / Europe PMC",
-      "country": "",
-      "published": "2027-02-01",
-      "published_display": "01.02.2027",
-      "topic": "diabetes",
-      "category": "forschung",
-      "press": false,
-      "evidence": "frueh",
-      "evidence_key": "frueh",
-      "study_phase": "Nicht angegeben",
-      "priority": 0
     }
   ],
   "full_refresh": true,
   "translation_check": {
-    "checked": 40,
+    "checked": 36,
     "repaired": 0,
     "language": "de",
     "source_content_refetched": true,
-    "gemini_batches": 10
+    "gemini_batches": 9
   }
 }
